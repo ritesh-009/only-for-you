@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>How Much Do You Love Me? ❤️</title>
+<style>
+body {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #ff9a9e, #fad0c4);
+  height: 100vh;
+  overflow: hidden;
+}
+
+h1 {
+  margin-top: 100px;
+  font-size: 40px;
+  color: white;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 20px;
+}
+
+#yes {
+  background-color: #28a745;
+  color: white;
+}
+
+#no {
+  background-color: #dc3545;
+  color: white;
+  position: absolute;
+}
+</style>
+</head>
+<body>
+
+<h1>How much do you love me? 💖</h1>
+
+<button id="yes" onclick="yesClicked()">Infinity ♾️</button>
+<button id="no" onmouseover="moveButton()">Not that much 😅</button>
+
+<script>
+function yesClicked() {
+  document.body.innerHTML = "<h1 style='color:white;margin-top:200px;'>I LOVE YOU MORE ❤️😘</h1>";
+}
+
+function moveButton() {
+  var x = Math.random() * (window.innerWidth - 150);
+  var y = Math.random() * (window.innerHeight - 150);
+  document.getElementById("no").style.left = x + "px";
+  document.getElementById("no").style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
